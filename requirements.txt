@@ -1,0 +1,20 @@
+# Utilities
+numpy
+pandas
+
+# Face recognition
+scikit-learn
+dlib-bin                  # prebuilt dlib (no compiling on Windows)
+face_recognition_models   # pretrained models, from PyPI instead of GitHub
+setuptools<70.0.0         # keeps pkg_resources available, which the models package needs
+
+# Backend
+supabase                  # database
+bcrypt                    # password hashing
+
+# Extras
+segno                     # QR code generation
+pillow                    # image preprocessing
+
+# Frontend
+streamlit
